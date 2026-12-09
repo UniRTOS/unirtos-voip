@@ -1,7 +1,7 @@
 /**
  * @file qcm_voip_pcm.c
  * @brief 将 ASR PCMA 媒体回调接入 UniRTOS 双向 PCM 流。
- * @note QuecDuino 的 ES8311 使用 BCLK 倍频，硬件保持 16 kHz，SIP 媒体保持 8 kHz。
+ * @note QuecZ 的 ES8311 使用 BCLK 倍频，硬件保持 16 kHz，SIP 媒体保持 8 kHz。
  */
 #include "qcm_voip_port.h"
 #include "qcm_voip_pcm.h"
